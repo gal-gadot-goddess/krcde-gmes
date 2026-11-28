@@ -30,7 +30,8 @@
     "028 - We Don't Have to Say Goodbye.mp3": 1,
     "029 - Neon on the Water.mp3": 1,
     "030 - Heartbeat After Midnight.mp3": 1,
-    "031 - Neon on the Water.mp3": 1
+    "031 - Neon on the Water.mp3": 1,
+    "032 - Heartbeat After Midnight.mp3": 1
   },
   "posted": {
     "01-skyhook.html": {
@@ -112,6 +113,14 @@
       "timestamp": "2026-11-06T16:42:27.136865+00:00",
       "video": "/home/runner/work/krcde-gmes/krcde-gmes/output/08-cinder-climb-reel.mp4",
       "youtube": "FB8ylev28As"
+    },
+    "08-skyfire.html": {
+      "facebook": null,
+      "instagram": null,
+      "music": "032 - Heartbeat After Midnight.mp3",
+      "timestamp": "2026-11-28T17:28:43.614728+00:00",
+      "video": "/home/runner/work/krcde-gmes/krcde-gmes/output/08-skyfire-reel.mp4",
+      "youtube": "ROY4JKn5QLs"
     },
     "09-wraithwood.html": {
       "facebook": "1908359223485590",
