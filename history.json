@@ -31,7 +31,8 @@
     "029 - Neon on the Water.mp3": 1,
     "030 - Heartbeat After Midnight.mp3": 1,
     "031 - Neon on the Water.mp3": 1,
-    "032 - Heartbeat After Midnight.mp3": 1
+    "032 - Heartbeat After Midnight.mp3": 1,
+    "033 - Out of the Blue.mp3": 1
   },
   "posted": {
     "01-skyhook.html": {
@@ -97,6 +98,14 @@
       "timestamp": "2026-11-08T15:54:45.588669+00:00",
       "video": "/home/runner/work/krcde-gmes/krcde-gmes/output/06-jetstream-reel.mp4",
       "youtube": "CPGeqOTuL7o"
+    },
+    "07-deep-rush.html": {
+      "facebook": null,
+      "instagram": null,
+      "music": "033 - Out of the Blue.mp3",
+      "timestamp": "2026-11-29T17:35:33.922439+00:00",
+      "video": "/home/runner/work/krcde-gmes/krcde-gmes/output/07-deep-rush-reel.mp4",
+      "youtube": "22nWCVJ-8_U"
     },
     "07-gearfall.html": {
       "facebook": "1802593304333814",
