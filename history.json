@@ -32,7 +32,8 @@
     "030 - Heartbeat After Midnight.mp3": 1,
     "031 - Neon on the Water.mp3": 1,
     "032 - Heartbeat After Midnight.mp3": 1,
-    "033 - Out of the Blue.mp3": 1
+    "033 - Out of the Blue.mp3": 1,
+    "034 - Out of the Blue.mp3": 1
   },
   "posted": {
     "01-skyhook.html": {
@@ -90,6 +91,14 @@
       "timestamp": "2026-11-09T19:42:30.612360+00:00",
       "video": "/home/runner/work/krcde-gmes/krcde-gmes/output/04-mine-rush-reel.mp4",
       "youtube": "w0qB64qlaog"
+    },
+    "06-crimson-ronin.html": {
+      "facebook": null,
+      "instagram": null,
+      "music": "034 - Out of the Blue.mp3",
+      "timestamp": "2026-11-30T22:16:48.245023+00:00",
+      "video": "/home/runner/work/krcde-gmes/krcde-gmes/output/06-crimson-ronin-reel.mp4",
+      "youtube": "ePOs8drwTU0"
     },
     "06-jetstream.html": {
       "facebook": "2503579917128232",
