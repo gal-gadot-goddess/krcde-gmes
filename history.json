@@ -34,7 +34,8 @@
     "032 - Heartbeat After Midnight.mp3": 1,
     "033 - Out of the Blue.mp3": 1,
     "034 - Out of the Blue.mp3": 1,
-    "035 - The Space Between Us.mp3": 1
+    "035 - The Space Between Us.mp3": 1,
+    "036 - The Space Between Us.mp3": 1
   },
   "posted": {
     "01-skyhook.html": {
@@ -126,12 +127,12 @@
       "youtube": "xiMGiNHGl1M"
     },
     "08-cinder-climb.html": {
-      "facebook": "1734278008118356",
-      "instagram": "18117057062148923",
-      "music": "010 - Chasing the Last Light.mp3",
-      "timestamp": "2026-11-06T16:42:27.136865+00:00",
+      "facebook": null,
+      "instagram": null,
+      "music": "036 - The Space Between Us.mp3",
+      "timestamp": "2026-12-03T11:10:48.471700+00:00",
       "video": "/home/runner/work/krcde-gmes/krcde-gmes/output/08-cinder-climb-reel.mp4",
-      "youtube": "FB8ylev28As"
+      "youtube": "QXLxkTT_4tI"
     },
     "08-skyfire.html": {
       "facebook": null,
