@@ -36,7 +36,8 @@
     "034 - Out of the Blue.mp3": 1,
     "035 - The Space Between Us.mp3": 1,
     "036 - The Space Between Us.mp3": 1,
-    "037 - Where the Music Takes Us.mp3": 1
+    "037 - Where the Music Takes Us.mp3": 1,
+    "038 - Where the Music Takes Us.mp3": 1
   },
   "posted": {
     "01-skyhook.html": {
@@ -104,12 +105,12 @@
       "youtube": "ePOs8drwTU0"
     },
     "06-jetstream.html": {
-      "facebook": "2503579917128232",
-      "instagram": "18097111088679474",
-      "music": "012 - Gravity.mp3",
-      "timestamp": "2026-11-08T15:54:45.588669+00:00",
+      "facebook": null,
+      "instagram": null,
+      "music": "038 - Where the Music Takes Us.mp3",
+      "timestamp": "2026-12-05T17:52:30.026022+00:00",
       "video": "/home/runner/work/krcde-gmes/krcde-gmes/output/06-jetstream-reel.mp4",
-      "youtube": "CPGeqOTuL7o"
+      "youtube": "SGdr7epuX5M"
     },
     "07-deep-rush.html": {
       "facebook": null,
