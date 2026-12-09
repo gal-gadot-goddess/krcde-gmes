@@ -40,7 +40,8 @@
     "038 - Where the Music Takes Us.mp3": 1,
     "039 - The Night We Didn't Go Home.mp3": 1,
     "040 - The Night We Didn't Go Home.mp3": 1,
-    "041 - Halfway to Forever.mp3": 1
+    "041 - Halfway to Forever.mp3": 1,
+    "042 - Halfway to Forever.mp3": 1
   },
   "posted": {
     "01-skyhook.html": {
@@ -84,12 +85,12 @@
       "youtube": "ltN3Es753B0"
     },
     "04-lilyhop.html": {
-      "facebook": "1214572434476880",
-      "instagram": "17918654466466051",
-      "music": "016 - We Were Here.mp3",
-      "timestamp": "2026-11-12T17:31:07.538279+00:00",
+      "facebook": null,
+      "instagram": null,
+      "music": "042 - Halfway to Forever.mp3",
+      "timestamp": "2026-12-09T23:59:48.900296+00:00",
       "video": "/home/runner/work/krcde-gmes/krcde-gmes/output/04-lilyhop-reel.mp4",
-      "youtube": "geUSnlyGs8w"
+      "youtube": "JaRtyfM2_qs"
     },
     "04-mine-rush.html": {
       "facebook": null,
