@@ -42,7 +42,8 @@
     "040 - The Night We Didn't Go Home.mp3": 1,
     "041 - Halfway to Forever.mp3": 1,
     "042 - Halfway to Forever.mp3": 1,
-    "043 - Nothing Left to Prove.mp3": 1
+    "043 - Nothing Left to Prove.mp3": 1,
+    "044 - Nothing Left to Prove.mp3": 1
   },
   "posted": {
     "01-skyhook.html": {
@@ -62,12 +63,12 @@
       "youtube": "oMdZiME0l3A"
     },
     "02-fernway.html": {
-      "facebook": "1699135854972698",
-      "instagram": "17978140158175075",
-      "music": "018 - Electric Between Us.mp3",
-      "timestamp": "2026-11-14T15:42:40.831681+00:00",
+      "facebook": null,
+      "instagram": null,
+      "music": "044 - Nothing Left to Prove.mp3",
+      "timestamp": "2026-12-12T02:20:59.818473+00:00",
       "video": "/home/runner/work/krcde-gmes/krcde-gmes/output/02-fernway-reel.mp4",
-      "youtube": "IGqCk4Bprmo"
+      "youtube": "AAxOSuSckw0"
     },
     "03-deep-drift.html": {
       "facebook": null,
