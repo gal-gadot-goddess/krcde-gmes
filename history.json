@@ -43,7 +43,8 @@
     "041 - Halfway to Forever.mp3": 1,
     "042 - Halfway to Forever.mp3": 1,
     "043 - Nothing Left to Prove.mp3": 1,
-    "044 - Nothing Left to Prove.mp3": 1
+    "044 - Nothing Left to Prove.mp3": 1,
+    "045 - Before the Morning Finds Us.mp3": 1
   },
   "posted": {
     "01-skyhook.html": {
@@ -55,12 +56,12 @@
       "youtube": "ME7iwpNYwoQ"
     },
     "01-tidecaller.html": {
-      "facebook": "1838909537306532",
-      "instagram": "18643976848042134",
-      "music": "019 - One More Night Alive.mp3",
-      "timestamp": "2026-11-15T16:14:11.743489+00:00",
+      "facebook": null,
+      "instagram": null,
+      "music": "045 - Before the Morning Finds Us.mp3",
+      "timestamp": "2026-12-13T01:03:03.384489+00:00",
       "video": "/home/runner/work/krcde-gmes/krcde-gmes/output/01-tidecaller-reel.mp4",
-      "youtube": "oMdZiME0l3A"
+      "youtube": "h5wXoZiTj3c"
     },
     "02-fernway.html": {
       "facebook": null,
