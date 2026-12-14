@@ -44,7 +44,8 @@
     "042 - Halfway to Forever.mp3": 1,
     "043 - Nothing Left to Prove.mp3": 1,
     "044 - Nothing Left to Prove.mp3": 1,
-    "045 - Before the Morning Finds Us.mp3": 1
+    "045 - Before the Morning Finds Us.mp3": 1,
+    "046 - Before the Morning Finds Us.mp3": 1
   },
   "posted": {
     "01-skyhook.html": {
@@ -248,12 +249,12 @@
       "youtube": "IyZL3rgKzAs"
     },
     "20-temple-of-sun.html": {
-      "facebook": "1148927107594196",
-      "instagram": "18111846131231298",
-      "music": "020 - One More Night Alive.mp3",
-      "timestamp": "2026-11-16T19:29:25.498827+00:00",
+      "facebook": null,
+      "instagram": null,
+      "music": "046 - Before the Morning Finds Us.mp3",
+      "timestamp": "2026-12-14T00:43:50.705409+00:00",
       "video": "/home/runner/work/krcde-gmes/krcde-gmes/output/20-temple-of-sun-reel.mp4",
-      "youtube": "d4lt_nnyFec"
+      "youtube": "YdHZvooKdAc"
     }
   }
 }
