@@ -51,7 +51,8 @@
     "049 - Closer Than We Were.mp3": 1,
     "050 - Closer Than We Were.mp3": 1,
     "051 - Dancing on the Edge of Tomorrow.mp3": 1,
-    "052 - Dancing on the Edge of Tomorrow.mp3": 1
+    "052 - Dancing on the Edge of Tomorrow.mp3": 1,
+    "053 - We Were Never Meant to Stay.mp3": 1
   },
   "posted": {
     "01-skyhook.html": {
@@ -167,12 +168,12 @@
       "youtube": "RV3FqMTeM-E"
     },
     "10-dune-drifter.html": {
-      "facebook": "1127201820088493",
-      "instagram": "18135409958504692",
-      "music": "027 - We Don't Have to Say Goodbye.mp3",
-      "timestamp": "2026-11-23T21:06:28.565073+00:00",
+      "facebook": null,
+      "instagram": null,
+      "music": "053 - We Were Never Meant to Stay.mp3",
+      "timestamp": "2026-12-20T15:11:18.562552+00:00",
       "video": "/home/runner/work/krcde-gmes/krcde-gmes/output/10-dune-drifter-reel.mp4",
-      "youtube": "Hb2tbzQraMw"
+      "youtube": "G-bjZwf8AAo"
     },
     "12-gravity-foundry.html": {
       "facebook": null,
